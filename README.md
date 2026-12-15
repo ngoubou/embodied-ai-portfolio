@@ -1,25 +1,27 @@
 # Embodied AI Portfolio
 
-**Vision:** How do you design AI systems that are both physically embodied and computationally sovereign — capable of perception,
-decision-making, and adaptation entirely on-device, in environments that make no assumptions about external infrastructure,
-connectivity, or environment-specific calibration at deployment time?
+**Vision:** How do you design AI systems that are both physically embodied and computationally sovereign: capable of perception, decision-making and adaptation entirely on-device, in environments that make no assumptions about external infrastructure, connectivity or environment-specific calibration at deployment time?
 
-## Research Focus
+## Research focus
 
-Three open problems I'm working toward:
-1. On-device perception without calibration assumptions
-2. ...
-3. ...
+1. **On-device perception without environmental assumptions.** When does onboard sensing break, and how can a robot detect that it has?
+2. **Decentralised decision-making under communication loss.** Swarms that keep coordinating when links drop.
+3. **Rigorous evaluation of robot behaviour.** Factorial designs, replication and statistical inference instead of cherry-picked trials.
 
-## Active Threads
+## Active work
 
-| Thread | Status | Repo / Notebook |
-|--------|--------|-----------------|
-| BioInspired Computing (Sem 1) | 🟡 In progress | [AI-BioInco-2026](https://www2.uni-luebeck.de/en/modulhandbuecher/details/2523) |
-| Paparazzi UAV recon | 🔵 Planned | - |
-| Crazyflie experiment | 🔵 Planned | - |
+| Project | Status | Link |
+|---|---|---|
+| Bio-Inspired Computing (MSc Sem 1): collective decision-making in swarms, and evolved neural controllers for maze navigation (module grade 1.0) | Public write-up coming Q1 2027 | — |
+| Intelligent Cooperative Agents (MSc Sem 2): ACT-R cognitive agents that learn to cooperate in a 2-player physics game | In progress, to Feb 2027 | — |
+| Mavic Pro vision-positioning failure: 2×2×2 randomised factorial experiment (surface × light × altitude) | Running, Dec 2026 | coming soon |
+| Swarm Gradient Bug Algorithm reproduction on Crazyflie | Hardware phase from Feb 2027 | — |
+| Paparazzi UAV autopilot reconnaissance | Planned | — |
+
+## Approach
+
+I bring experimental design and statistical inference to robotics: decide the design before collecting data, randomise, replicate, and report uncertainty.
 
 ## Background
 
-Brief: BSc Mathematics + Statistics, MSc AI at University of Lübeck (2026–).
-<!-- Long-form: [link to your website if you have one, or leave blank] -->
+BSc Mathematics and Statistics · MSc Artificial Intelligence, University of Lübeck (2026–)
