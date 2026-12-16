@@ -1,7 +1,6 @@
 # Embodied AI Portfolio
 
-**Vision:** How do you design AI systems that are both physically embodied and computationally sovereign: capable of perception, decision-making and adaptation entirely on-device, in environments that make no assumptions about external infrastructure, connectivity or environment-specific calibration at deployment time?
-
+**Vision:** How do you design embodied, computationally sovereign AI systems that perceive, decide and adapt entirely on-device, without relying on external infrastructure or connectivity, and whose assumptions about the world are continually tested against their own predictions and revised on-device rather than calibrated in advance?
 ## Research focus
 
 1. **On-device perception without environmental assumptions.** When does onboard sensing break, and how can a robot detect that it has?
