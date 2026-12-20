@@ -17,7 +17,7 @@ I bring experimental design and statistical inference to robotics: fix the desig
 
 | Project | Question | Status |
 |---|---|---|
-| Bio-Inspired Computing (MSc Sem 1): collective decision-making in swarms; evolved neural controllers for maze navigation (module grade 1.0) | 2 | Completed; public write-up Q1 2027 |
+| Bio-Inspired Computing (MSc Sem 1): collective decision-making in swarms; evolved neural controllers for maze navigation (module grade 1.0, top grade on the German scale) | 2 | Completed; public write-up Q1 2027 |
 | Intelligent Cooperative Agents (MSc Sem 2): ACT-R agents that learn to cooperate in a 2-player physics game, revising utilities from outcome feedback | 2 | In progress, to Feb 2027 |
 | Mavic Pro vision-positioning failure: 2×2×2 randomised factorial experiment (surface × light × altitude) | 1 | Designed; runs Q1 2027 |
 | Braitenberg vehicles, from reactive to predictive: minimal agents that revise their own wiring from prediction error, in simulation then on a nano-drone | 1 | Planned, from Q1 2027 |
